@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062950614009",
+    "project_id": "taskchat-54f13",
+    "storage_bucket": "taskchat-54f13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062950614009:android:230dacbc2a0fc796f54328",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArnM4bmuq9AQ9NrDO1FdKKvigWdqQ2rgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
